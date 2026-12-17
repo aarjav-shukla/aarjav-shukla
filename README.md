@@ -11,9 +11,7 @@
     <img src="assests/badge-email.svg" alt="Email" />
   </a>
 </div>
-
 <br/>
-
 
 <!-- <div align="center">
   <strong>Aarjav Shukla</strong> · aarjav-shukla<br/>
