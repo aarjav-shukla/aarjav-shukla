@@ -84,7 +84,7 @@
 
   <!-- identity -->
   <text x="112" y="150" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5" class="name">Aarjav Shukla</text>
-  <text x="114" y="192" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="400" letter-spacing="0.2" class="sub">Software developer</text>
+  <text x="114" y="192" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="400" letter-spacing="0.2" class="sub"><tspan fill="#EC4899">Software Developer</tspan></text>
 
   <!-- terminal panel -->
   <g font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace">
@@ -93,10 +93,10 @@
     <text x="138" y="276" font-size="18" class="name">&gt;</text>
     <g font-size="18" class="term">
     <text x="170" y="276" clip-path="url(#c0)" textLength="444" lengthAdjust="spacing">const developer = new AarjavShukla();</text>
-    <text x="170" y="276" clip-path="url(#c1)" textLength="336" lengthAdjust="spacing">building systems that scale.</text>
-    <text x="170" y="276" clip-path="url(#c2)" textLength="360" lengthAdjust="spacing">git commit -m 'shipping ideas'</text>
-    <text x="170" y="276" clip-path="url(#c3)" textLength="324" lengthAdjust="spacing">// turning coffee into code</text>
-    <text x="170" y="276" clip-path="url(#c4)" textLength="264" lengthAdjust="spacing">npm run build --future</text>
+    <text x="170" y="276" clip-path="url(#c1)" textLength="336" lengthAdjust="spacing">building systems that scales.</text>
+    <text x="170" y="276" clip-path="url(#c2)" textLength="360" lengthAdjust="spacing">git commit -m "this should probably work</text>
+    <text x="170" y="276" clip-path="url(#c3)" textLength="324" lengthAdjust="spacing">npm run become-dangerously-good</text>
+    <text x="170" y="276" clip-path="url(#c4)" textLength="264" lengthAdjust="spacing">404: still figuring it all out</text>
     </g>
   <rect y="255" width="10" height="26" rx="1" fill="url(#accent)">
     <animate attributeName="x" calcMode="discrete" dur="26.15s" repeatCount="indefinite"
