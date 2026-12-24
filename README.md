@@ -39,13 +39,10 @@ const aarjav: Developer = {
 </td>
 </tr>
 </table>
-
 <br/>
-
 <div align="center">
   <img src="assests/divider-skill-map.svg" width="100%">
 </div>
-
 <div align="center">
   <img src="assests/skill-map (2).svg" alt="Skill Map" width="100%">
 </div>
