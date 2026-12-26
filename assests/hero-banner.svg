@@ -94,7 +94,7 @@
     <g font-size="18" class="term">
     <text x="170" y="276" clip-path="url(#c0)" textLength="444" lengthAdjust="spacing">const developer = new AarjavShukla();</text>
     <text x="170" y="276" clip-path="url(#c1)" textLength="336" lengthAdjust="spacing">building systems that scales.</text>
-    <text x="170" y="276" clip-path="url(#c2)" textLength="360" lengthAdjust="spacing">git commit -m "this should probably work</text>
+    <text x="170" y="276" clip-path="url(#c2)" textLength="360" lengthAdjust="spacing">git commit -m "this should probably work"</text>
     <text x="170" y="276" clip-path="url(#c3)" textLength="324" lengthAdjust="spacing">npm run become-dangerously-good</text>
     <text x="170" y="276" clip-path="url(#c4)" textLength="264" lengthAdjust="spacing">404: still figuring it all out</text>
     </g>
